@@ -211,7 +211,8 @@ a:hover {
 
 /* header style start  */
 .site-header {
-    position: sticky;
+    position: fixed;
+    width: 100%;
     top: 0px;
     z-index: 999;
 }
@@ -539,4 +540,24 @@ a:hover {
 .form-check-input:checked {
     border-color: var(--textfblue) !important;
     background-color: var(--textfblue) !important;
+}
+
+.prodigy-blog-titles {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#content {
+    margin-top: 60px;
+}
+
+@media screen and (max-width: 900px) {
+    .prodigy-blog-titles {
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    #content {
+    margin-top: 60px;
+}
 }

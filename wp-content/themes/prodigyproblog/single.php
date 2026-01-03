@@ -7,7 +7,7 @@
 get_header();
 ?>
 
-<div class="container py-md-5 py-3">
+<div class="container py-md-4 py-3">
 	<div class="row">
 		<div class="col-lg-8 col-12">
 			<?php if (have_posts()) :
